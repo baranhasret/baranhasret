@@ -1,16 +1,7 @@
-![Baran Hasret — Web, mobile and games](./banner.svg)
+![Baran Hasret — Full-stack and game developer. Web, mobile and games.](./banner.svg)
 
-I build software for insurance agencies and make mobile games. My work spans the screens people use, the APIs behind them, and the small interactions that make a game feel right.
+<a href="https://github.com/baranhasret?tab=repositories"><img src="./repos.svg" width="49%" alt="Repositories"></a> <a href="https://github.com/baranhasret#js-contribution-activity-description"><img src="./activity.svg" width="49%" alt="Contributions"></a>
 
-### What I’m building
+![Selected work — Agency CRM, mobile insurance apps, team dashboards, football career games, talent scouting and puzzle prototypes.](./work.svg)
 
-**Insurance software**  
-I work on CRM tools, quote workflows, and mobile apps that help agents move from a customer request to a quote.
-
-**Team dashboards**  
-I bring call activity and weekly performance into one view so team leads can see how the week is going.
-
-**Mobile games**  
-I’m exploring two sides of football on mobile — following a player’s career and scouting for talent. I also prototype casual puzzle games.
-
-`TypeScript`  `JavaScript`  `C#`
+![Primary languages across 20 projects in December 2026 — TypeScript 50%, GDScript 25%, JavaScript 10%, Python 10%, C# 5%.](./stack.svg)

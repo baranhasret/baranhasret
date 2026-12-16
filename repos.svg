@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="76" viewBox="0 0 590 76" role="img"><title>REPOSITORIES</title>
+ <defs><linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#091421"/><stop offset="1" stop-color="#00313c"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#2cdaca" stop-opacity=".4"/><stop offset="1" stop-color="#16bdbc" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#61d4d3" opacity=".13"/></pattern>
+ </defs><rect x="2" y="2" width="586" height="72" rx="16" fill="url(#bg)" stroke="#275063"/><text x="30" y="48" font-family="monospace" fill="#56e6da" font-size="22" font-weight="700" letter-spacing="2">REPOSITORIES</text><path d="M527 50L551 26M531 26H551V46" fill="none" stroke="#ff995f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
